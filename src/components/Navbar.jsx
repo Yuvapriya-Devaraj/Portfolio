@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 function Navbar() {
   const [active, setActive] = useState("about");
 
-  const links = ["about", "projects", "skills", "contact"];
+  const links = ["about", "projects", "skills", "contact","interviewReady"];
 
   useEffect(() => {
     const handleScroll = () => {

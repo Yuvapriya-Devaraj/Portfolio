@@ -4,7 +4,7 @@ function Projects() {
     title: "MedAgent - AI Clinical Assistant",
     desc: "AI-powered healthcare assistant using Hybrid RAG, BioBERT, and FastAPI for intelligent medical support and risk prediction.",
     tech: "FastAPI • PyTorch • FAISS • Redis",
-    git: ""
+    git: "https://github.com/nola0218/MedAgent.git"
   },
 
   {
@@ -18,7 +18,7 @@ function Projects() {
     title: "Sentiment Analysis System",
     desc: "Machine learning model for analyzing social media sentiment using TF-IDF and NLP preprocessing techniques.",
     tech: "Python • Scikit-learn • NLTK",
-    git:"https://github.com/Yuvapriya-Devaraj/Sentiment_Analysis"
+    git:"https://github.com/Yuvapriya-Devaraj/Sentiment_Analysis",
   },
 ];
 
